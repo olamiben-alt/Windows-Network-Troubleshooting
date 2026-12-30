@@ -29,7 +29,7 @@ environment as part of my IT support training.
 
 | Lab | Topic | Status |
 |-----|-------|--------|
-| 01 | Network Configuration Analysis | In Progress |
+| 01 | [Network Configuration Analysis](Lab-01-Network-Configuration.md) | ✅ Completed |
 | 02 | Testing Network Connectivity | Pending |
 | 03 | DNS Troubleshooting | Pending |
 | 04 | DHCP Release and Renewal | Pending |
