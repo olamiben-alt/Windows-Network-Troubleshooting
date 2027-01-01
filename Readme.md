@@ -32,7 +32,7 @@ environment as part of my IT support training.
 | 01 | [Network Configuration Analysis](Lab-01-Network-Configuration.md) | ✅ Completed |
 | 02 | [Testing Network Connectivity](Lab-02-Network-Connectivity.md) | ✅ Completed |
 |Lab 03| [DHCP and DNS Troubleshooting](Lab-03-DHCP-and-DNS-Troubleshooting.md) | ✅ Completed |
-| 04 | DHCP Release and Renewal | Pending |
+| 04 | [DHCP Release and Renewal](Lab-04-DHCP-Release-and-Renewal.md) | ✅ Completed |
 | 05 | APIPA Troubleshooting | Pending |
 | 06 | Network Route Analysis | Pending |
 
